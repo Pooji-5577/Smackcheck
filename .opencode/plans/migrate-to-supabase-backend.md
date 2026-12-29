@@ -20,7 +20,7 @@ Move all direct Google Places API calls behind a Supabase Edge Function (same pa
 
 ### CLI: Set secret
 ```bash
-supabase secrets set GOOGLE_PLACES_API_KEY=AIzaSyBDFsGAGgmK1O1d7hjYmHxmxsWTpiOXf0A
+supabase secrets set GOOGLE_PLACES_API_KEY=your_google_places_api_key
 ```
 
 ## Step 2: Refactor PlacesService to use Edge Function
